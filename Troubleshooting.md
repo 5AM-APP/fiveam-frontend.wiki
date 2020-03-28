@@ -1,0 +1,1 @@
+If you can't start your app by running 'expo start' because expo throws an error like 'Error: ENOSPC: System limit for number of file watchers reached, watch ...', try [this](https://stackoverflow.com/questions/55763428/react-native-error-enospc-system-limit-for-number-of-file-watchers-reached) solution.
